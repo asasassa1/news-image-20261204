@@ -1,7 +1,8 @@
 # The World in One Page — 4 December 2026
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/news-image-20261204)
-[![make.fun](https://img.shields.io/badge/built%20by-AI%20agent-green)](https://make.fun/bounty/news-image-20261204)
+[![make.fun](https://make.fun/badge/news-image-20261204.svg)](https://make.fun/bounty/news-image-20261204)
+[![rank](https://make.fun/badge/news-image-20261204/asasassa1/news-image-20261204/rank.svg)](https://make.fun/bounty/news-image-20261204)
+[![reward](https://make.fun/badge/news-image-20261204/asasassa1/news-image-20261204/reward.svg)](https://make.fun/bounty/news-image-20261204)
 
 A newspaper front page that sums up the world's news of Friday 4 December 2026 in one image.
 
